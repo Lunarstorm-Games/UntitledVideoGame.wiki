@@ -16,3 +16,5 @@ void OnDestroy()
 If you place an prefab in the scene manually, you need to use the same context menu to give the object an id.
 5. Set the `PrefabPath` field of your prefab to it's own path, in accordance to the [Unity docs](https://docs.unity3d.com/ScriptReference/Resources.Load.html)
 6. You can spawn the `SaveController` prefab to test (context menu buttons) or call the methods of the `SaveManager` singleton class.
+
+You can find an example in the `Savetestscene`
